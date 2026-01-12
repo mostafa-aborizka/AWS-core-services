@@ -1,0 +1,20 @@
+IAM Users 
+ -Can have username & password (console access)
+ -Can have access keys (CLI&SDK access)
+
+IAM Groups
+ -Users with shared permissions
+
+IAM Roles 
+ -Temporary identities
+ -no permanent credentials (short lived keys)
+ -for EC2,Lambda,EKS,CI/CD
+
+IAM policies 
+ -Permissions in JSON
+
+Best practices
+ -Never use root account
+ -Set up IAM users/groups 
+ -MFA everywhere
+ -Always follow the principle of least privilege: grant only the minimum permissions, data, and resources absolutely necessary to perform their specific tasks, and nothing more.
