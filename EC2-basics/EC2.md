@@ -21,15 +21,15 @@
 - scaling policies defines how to respond to changes in demand 
 
 # Elastic load balancer 
-**Application load balancer** 
-- web apps with L7 routing(http/https) 
-- microservices architecture 
-- lambda targets
-**Network load balancer** 
-- TCP and UDP based apps 
-- ultra high performance, low latency
-**Gateway load balancer** 
-- deploy and manage 3rd party network appliances 
-- centralized inspection and monitoring 
-- firewalls, intrusion detection and prevention systems
-- deep packet inspection systems 
+1. **Application load balancer** : 
+ - web apps with L7 routing(http/https) 
+ - microservices architecture 
+ - lambda targets
+2. **Network load balancer** : 
+ - TCP and UDP based apps 
+ - ultra high performance, low latency
+3. **Gateway load balancer** : 
+ - deploy and manage 3rd party network appliances 
+ - centralized inspection and monitoring 
+ - firewalls, intrusion detection and prevention systems
+ - deep packet inspection systems 
